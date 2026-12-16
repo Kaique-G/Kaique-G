@@ -90,7 +90,7 @@ Evoluir continuamente na área de tecnologia, desenvolvendo projetos práticos e
 ## 📫 Contato
 
 <p align="left">
-  <a href="[https://www.linkedin.com/in/SEU-USUARIO/" target="_blank](https://www.linkedin.com/in/kaique-gomes-ba0726380/)">
+  <a href="https://www.linkedin.com/in/SEU-USUARIO/" target="_blank](https://www.linkedin.com/in/kaique-gomes-ba0726380/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
