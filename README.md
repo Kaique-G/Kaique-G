@@ -25,20 +25,38 @@ Gosto de aprender na prática, desenvolver laboratórios, documentar projetos e 
 
 ## 🧰 Tecnologias e ferramentas
 
-### Sistemas operacionais
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+### 🐧 Sistemas operacionais
 
-### Redes e infraestrutura
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+\<p>   \<img src="[https://skillicons.dev/icons?i=linux,kali,windows](https://skillicons.dev/icons?i=linux,kali,windows)" /> \</p>
 
-### Segurança
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
-![Medusa](https://img.shields.io/badge/Medusa-Security-333333?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+### 🌐 Redes e infraestrutura
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cisco,azure,virtualbox](https://skillicons.dev/icons?i=cisco,azure,virtualbox)" />
+\</p>
+
+### 🔐 Cibersegurança
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-214478?style=for-the-badge](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Medusa-333333?style=for-the-badge](https://img.shields.io/badge/Medusa-333333?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />
+\</p>
+
+### 💻 Desenvolvimento e ferramentas
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,git,github,vscode](https://skillicons.dev/icons?i=html,css,git,github,vscode)" />
+\</p>
+
+### 📚 Em aprendizado
+
+- Administração de sistemas Linux
+- Windows Server e Active Directory
+- Segurança de redes
+- Auditoria de autenticação
+- Programação e Inteligência Artificial
+
 
 ## 📂 Projetos em destaque
 
