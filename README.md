@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Banner Kaique-G">
+</p>
 # Olá! Eu sou Kaique Gomes 👋
 
 ### 🛡️ Estudante de Tecnologia | Cibersegurança | Linux | Infraestrutura de Redes
