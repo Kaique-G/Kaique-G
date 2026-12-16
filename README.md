@@ -85,5 +85,20 @@ Desenvolvimento de infraestrutura em nuvem utilizando serviços Azure, redes vir
 Evoluir continuamente na área de tecnologia, desenvolvendo projetos práticos e construindo uma base sólida em cibersegurança e infraestrutura.
 
 ---
+---
+
+## 📫 Contato
+
+<p align="left">
+  <a href="[https://www.linkedin.com/in/SEU-USUARIO/" target="_blank](https://www.linkedin.com/in/kaique-gomes-ba0726380/)">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Transformando curiosidade em conhecimento, e conhecimento em soluções.</i>
+</p>
 
 ⭐ Sempre aprendendo, praticando e construindo.
