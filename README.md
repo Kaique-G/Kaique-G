@@ -86,18 +86,4 @@ Evoluir continuamente na área de tecnologia, desenvolvendo projetos práticos e
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kaique-G&show_icons=true&theme=tokyonight&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaique-G&layout=compact&theme=tokyonight" />
-</p>
-
-## 📈 Atividade
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kaique-G&theme=tokyonight" />
-</p>
-
-
 ⭐ Sempre aprendendo, praticando e construindo.
